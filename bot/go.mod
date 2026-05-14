@@ -7,7 +7,7 @@ toolchain go1.25.3
 require (
 	github.com/prometheus/client_golang v1.23.2
 	github.com/rs/zerolog v1.34.0
-	github.com/slack-go/slack v0.17.3
+	github.com/slack-go/slack v0.23.1
 	modernc.org/sqlite v1.34.1
 )
 
